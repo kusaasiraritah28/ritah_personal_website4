@@ -6,10 +6,11 @@
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Times New Roman', Times, serif;
     background: linear-gradient(to right, #dceefc, #ffffff);
     color: #333;
 }
+
 
 /* Container */
 .container {
